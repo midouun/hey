@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لعبة العائلة - إهداء خاص</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>✨ عائلة المحبة ✨</h1>
+            <p>إهداء إلى الأخوات الغاليات والإخوة الأعزاء</p>
+        </header>
+
+        <main>
+            <div id="narrator-box">
+                <p>مرحباً! أنا <strong>ميلود</strong>، اختر أحد الأسماء أو الألقاب لتعرف قصته معنا.</p>
+            </div>
+
+            <div class="characters-grid" id="characters-list">
+                </div>
+
+            <div id="info-modal" class="modal hidden">
+                <div class="modal-content">
+                    <span class="close-btn">&times;</span>
+                    <h2 id="char-name"></h2>
+                    <p class="subtitle" id="char-nickname"></p>
+                    <p class="age-tag">العمر: <span id="char-age"></span></p>
+                    <div class="char-details">
+                        <p id="char-desc"></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>صنعت بكل حب ❤️</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
